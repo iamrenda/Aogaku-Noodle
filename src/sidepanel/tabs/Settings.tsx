@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import CourseSelector from "../components/CourseSelector";
 import MajorPicker from "../components/MajorPicker";
+import { FEEDBACK_FORM_URL } from "../const/feedbackUrl";
 import useCourses from "../hooks/useCourses";
 import useCourseSelection from "../hooks/useCourseSelection";
 import useMajor from "../hooks/useMajor";
@@ -81,6 +82,25 @@ export default function Settings() {
         <p className="m-0 mt-2 text-[13px] text-ink-soft">
           選んだ講義が講義タブに表示され、課題の取得対象になります。
         </p>
+      </section>
+
+      <section className="mt-8">
+        <h2 className="m-0 border-b border-rule pb-1.5 text-[15px] font-bold text-ink">
+          フィードバック
+        </h2>
+        <div className="mt-3 flex items-center justify-between gap-3">
+          <p className="m-0 text-[13px] text-ink-soft">
+            アイデア・要望・バグ報告をお寄せください。
+          </p>
+          <a
+            href={FEEDBACK_FORM_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="shrink-0 rounded-lg border border-brand bg-brand px-3 py-1.5 text-[13px] font-bold text-white no-underline transition-colors hover:bg-white hover:text-brand"
+          >
+            フォームを開く
+          </a>
+        </div>
       </section>
 
       <section className="mt-8">

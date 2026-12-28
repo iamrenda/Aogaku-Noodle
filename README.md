@@ -3,7 +3,7 @@
 青山学院大学の Moodle（agulms45）を、もっと見やすく、もっと使いやすくするための非公式・無料の Chrome 拡張機能です。
 講義一覧の整理、課題の一覧表示、シラバスへのワンクリックアクセスを提供します。
 
-<img width="1280" height="800" alt="title image" src="https://github.com/user-attachments/assets/26083088-0325-4534-861b-94510f43728b" />
+<img width="1280" alt="青学Noodle の講義一覧とサイドパネル" src="docs/images/hero.png" />
 
 ---
 
@@ -13,8 +13,7 @@
 
 講義一覧を見やすいUIに改善しました
 
-<img width="1280" height="800" alt="before image" src="https://github.com/user-attachments/assets/ea5ddfae-7fd0-49ac-a8fb-0bdc8842a15e" />
-<img width="1280" height="800" alt="after image" src="https://github.com/user-attachments/assets/eb64e8eb-1a8b-491d-b118-7e6a6777a988" />
+<img width="1280" alt="講義一覧の改善前と改善後" src="docs/images/courses-before-after.png" />
 
 ### 課題一覧
 
@@ -22,7 +21,7 @@
 - 不要な課題は「非表示」にでき、あとから見返すことも可能
 - Moodle のどのページからでもサイドパネルで確認できる
 
-<img width="1280" height="800" alt="assignment image" src="https://github.com/user-attachments/assets/c6970d74-c78d-4b82-bcf0-9ba67cec5f86" />
+<img width="1280" alt="サイドパネルの課題一覧" src="docs/images/assignments.png" />
 
 ### シラバス連携
 
@@ -89,7 +88,7 @@ Moodle には、すべての課題をまとめて見る場所がほとんどあ�
 
 <img width="1280" height="800" alt="Coming next" src="https://github.com/user-attachments/assets/addd1d65-5786-437a-af61-57ae273b1a37" />
 
-アイデア・要望・バグがあれば、[Issues](https://github.com/iamrenda/Aogaku-Noodle/issues) までお願いします。
+アイデア・要望・バグがあれば、[Googleフォーム](https://docs.google.com/forms/d/e/1FAIpQLScTTjrJPOqkyfRqF6sjpTk83LXXmWVbtNds4MOFYKJMG6jcxw/viewform) からお願いします。
 
 ---
 
